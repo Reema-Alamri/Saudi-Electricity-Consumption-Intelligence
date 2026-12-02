@@ -1,0 +1,66 @@
+Region,Sector,Electricity_Sold_GWh
+Riyadh,Residential,45213
+Makkah,Residential,41260
+Al-Madinah,Residential,10427
+Al-Qassim,Residential,7145
+Eastern region,Residential,26659
+Asir,Residential,7478
+Tabuk,Residential,3641
+Hail,Residential,3399
+Northern borders,Residential,1716
+Jazan,Residential,7943
+Najran,Residential,2345
+Al-Baha,Residential,1434
+Al-Jouf,Residential,2547
+Riyadh,Commercial,19429
+Makkah,Commercial,16457
+Al-Madinah,Commercial,3740
+Al-Qassim,Commercial,1868
+Eastern region,Commercial,10484
+Asir,Commercial,1795
+Tabuk,Commercial,43
+Hail,Commercial,834
+Northern borders,Commercial,431
+Jazan,Commercial,1911
+Najran,Commercial,863
+Al-Baha,Commercial,379
+Al-Jouf,Commercial,551
+Riyadh,Government,11279
+Makkah,Government,8002
+Al-Madinah,Government,2168
+Al-Qassim,Government,1876
+Eastern region,Government,5605
+Asir,Government,1880
+Tabuk,Government,1049
+Hail,Government,995
+Northern borders,Government,442
+Jazan,Government,2261
+Najran,Government,872
+Al-Baha,Government,388
+Al-Jouf,Government,703
+Riyadh,Industrial,7387
+Makkah,Industrial,7892
+Al-Madinah,Industrial,8266
+Al-Qassim,Industrial,1044
+Eastern region,Industrial,36641
+Asir,Industrial,293
+Tabuk,Industrial,99
+Hail,Industrial,282
+Northern borders,Industrial,27
+Jazan,Industrial,1407
+Najran,Industrial,28
+Al-Baha,Industrial,21
+Al-Jouf,Industrial,41
+Riyadh,Other,4179
+Makkah,Other,3598
+Al-Madinah,Other,3448
+Al-Qassim,Other,1196
+Eastern region,Other,4113
+Asir,Other,1033
+Tabuk,Other,447
+Hail,Other,687
+Northern borders,Other,45
+Jazan,Other,356
+Najran,Other,35
+Al-Baha,Other,57
+Al-Jouf,Other,242
